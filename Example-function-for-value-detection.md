@@ -1,4 +1,4 @@
-`
+```cpp
 void singleCard(){
     Card card;
     Image im;
@@ -36,4 +36,4 @@ void singleCard(){
     else
         std::cout << "Card Failed!" << "\n";
 }
-`
+```
