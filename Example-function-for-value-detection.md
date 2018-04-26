@@ -1,4 +1,5 @@
-`void singleCard(){
+`
+void singleCard(){
     Card card;
     Image im;
     card.loadBackgroundPerceptron();
@@ -34,4 +35,5 @@
     }
     else
         std::cout << "Card Failed!" << "\n";
-}`
+}
+`
