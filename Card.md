@@ -1,0 +1,3 @@
+Card is a class that represents a playing Card. Important functions that need to be executed before a Card is given to the Card detector are:
+* loadBackgroundPerceptron() --Card contains the Background Perceptron, which needs to loaded with loadBackgroundPerceptron().
+* readImage(std::string& errmsg, std::string& str) -- loads the pnm file that is located at the address str. The file must be a RGB pnm!
